@@ -25,6 +25,10 @@ Contract address `0xcfc99a10e0fa2c7aeb794721cc59bf77542c3eaa`, chain **4221**. T
 - [Reviewer guide](docs/reviewer-guide.md) gives the fixtures and expected results.
 - [Verification evidence](docs/verification.md) lists transaction links, protocol IDs, recorded states, and read-only reproduction steps.
 
+## Studionet explorer deployment
+
+A separate constructor-only deployment of the same source finalized successfully on Studionet, chain **61999**. Its finalized graph contains zero nodes and zero revocations. Clarke remains the functional demonstration covering all eight application transactions. [Studionet contract explorer](https://explorer-studio.genlayer.com/address/0x4364493ee771f86100c6Bb03Dd83B2438Ac1bca5) · [Deployment transaction](https://explorer-studio.genlayer.com/tx/0x6f4166acd321586b80fba398727578b2052ef13a3b5ab9dac65fd9082676f379) · [Verification details](docs/verification.md#studionet-constructor-only-deployment)
+
 ## Local verification
 
 The compatible GenVM v0.4 runner is pinned in the contract header. Use Python 3.12 and the versions in [requirements-dev.txt](requirements-dev.txt). With the pinned development dependencies and GenVM manager release `v0.6.0-rc14` available:

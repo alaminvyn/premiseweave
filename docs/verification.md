@@ -1,6 +1,6 @@
-# Clarke verification evidence
+# Deployment and functional verification
 
-## Identity and deployment
+## Clarke identity and deployment
 
 - Chain ID **4221**. Clarke AddressManager `0xA79dA7c238905fD0F10298cD579B0733ad1B1d0E`.
 - Intelligent Contract `0xcfc99a10e0fa2c7aeb794721cc59bf77542c3eaa`.
@@ -46,3 +46,11 @@ The approved gross ceiling was 0.03326 test GEN. Deposit refunds were verified u
 3. To inspect the graph, encode `get_graph()` with `genlayer-py`, then call `gen_call` with `type: "read"`, the contract address, a public caller address, and the SDK-serialized calldata. Use `status: "finalized"` and `transaction_hash_variant: "latest-final"` for the finalized-view request. Decode the response calldata and parse the JSON string. Verify finality independently with each transaction receipt.
 
 The receipts preserve consensus vote records and execution results. They do not establish unanimous agreement or provide a complete transcript of each validator's independent judgment.
+
+## Studionet constructor-only deployment
+
+Studionet, chain **61999**, reported `FINALIZED / FINISHED_WITH_RETURN` for one constructor deployment. Its EVM receipt succeeded. The finalized `get_graph()` returned zero nodes and zero revocations, with the approved test address as curator and issuer. The public explorer address page was reachable and included the deployed address. [Studionet contract explorer](https://explorer-studio.genlayer.com/address/0x4364493ee771f86100c6Bb03Dd83B2438Ac1bca5) · [Deployment transaction](https://explorer-studio.genlayer.com/tx/0x6f4166acd321586b80fba398727578b2052ef13a3b5ab9dac65fd9082676f379)
+
+The source bytes in the finalized deployment record and in the encoded deployment calldata each matched the published source byte for byte. All three copies have SHA-256 `9efb94647ef16837ecc056a1dd3f8789f20a1053093dc43986108b57a8805ad6`. The separate Studionet `gen_getContractCode` request returned an internal database error, so the comparison uses the finalized transaction record and its calldata. [Studionet evidence summary](evidence/studionet-deployment.json)
+
+This Studionet deployment provides an explorer address and a verified constructor result. The semantic assessments, alternative-path survival, and transitive invalidation were exercised in the eight finalized Clarke transactions above. Studionet's gross deployment cost was **0.000378878400010352 test GEN**, accounted for separately from the Clarke run.

@@ -1,0 +1,48 @@
+{
+  "scope": "Studionet constructor-only deployment. Clarke contains the functional verification.",
+  "network": "Studionet",
+  "chain_id": 61999,
+  "checked_at_utc": "2026-12-20T07:31:06.869102+00:00",
+  "contract_address": "0x4364493ee771f86100c6Bb03Dd83B2438Ac1bca5",
+  "explorer_contract_url": "https://explorer-studio.genlayer.com/address/0x4364493ee771f86100c6Bb03Dd83B2438Ac1bca5",
+  "explorer_transaction_url": "https://explorer-studio.genlayer.com/tx/0x6f4166acd321586b80fba398727578b2052ef13a3b5ab9dac65fd9082676f379",
+  "explorer_check": {
+    "http_status": 200,
+    "resolves_to": "https://explorer-studio.genlayer.com/address/0x4364493ee771f86100c6Bb03Dd83B2438Ac1bca5",
+    "contains_address": true
+  },
+  "evm_receipt": {
+    "transactionHash": "0x6f4166acd321586b80fba398727578b2052ef13a3b5ab9dac65fd9082676f379",
+    "blockHash": "0x6f4166acd321586b80fba398727578b2052ef13a3b5ab9dac65fd9082676f379",
+    "blockNumber": "0x0",
+    "status": "0x1",
+    "from": "0xf6dBF59cCaA56D044c3e7Bb72a136B96C277d52B",
+    "to": "0xb7278a61aa25c888815afc32ad3cc52ff24fe575",
+    "gasUsed": "0x7a1200",
+    "effectiveGasPrice": "0x0"
+  },
+  "genlayer_receipt": {
+    "transaction_hash": "0x6f4166acd321586b80fba398727578b2052ef13a3b5ab9dac65fd9082676f379",
+    "protocol_id": "0x6f4166acd321586b80fba398727578b2052ef13a3b5ab9dac65fd9082676f379",
+    "status": "FINALIZED",
+    "execution_result": "FINISHED_WITH_RETURN",
+    "consensus_result": 1,
+    "recipient": "0x4364493ee771f86100c6Bb03Dd83B2438Ac1bca5"
+  },
+  "source_match": {
+    "published_source_commit": "18d9ff29a181bf005d4bb51da7286d2f28175199",
+    "published_source_sha256": "9efb94647ef16837ecc056a1dd3f8789f20a1053093dc43986108b57a8805ad6",
+    "finalized_deployment_record_source_sha256": "9efb94647ef16837ecc056a1dd3f8789f20a1053093dc43986108b57a8805ad6",
+    "encoded_deployment_calldata_source_sha256": "9efb94647ef16837ecc056a1dd3f8789f20a1053093dc43986108b57a8805ad6",
+    "byte_for_byte_match": true,
+    "standalone_source_rpc_error": "gen_getContractCode failed (code=-32603): Internal database error"
+  },
+  "finalized_graph": {
+    "curator": "0xf6dBF59cCaA56D044c3e7Bb72a136B96C277d52B",
+    "nodes": [],
+    "premise_issuer": "0xf6dBF59cCaA56D044c3e7Bb72a136B96C277d52B",
+    "revocation_count": 0,
+    "root_disclosure": "Root premises are issuer declarations. The contract does not independently authenticate them as real-world facts."
+  },
+  "gross_cost_wei": 378878400010352
+}

@@ -2,6 +2,10 @@
 
 The demo uses fictional library hours to make the distinction between semantic support and graph validity easy to inspect. The two root statements are declarations by the approved Clarke test wallet. The leader and validators judge what follows from those statements. Revocation updates validity deterministically and makes no model call.
 
+## Choose the evidence for your review
+
+Use the Studionet address page to verify the separate deployment and its finalized constructor receipt. The empty graph reflects the constructor-only scope. Use the Clarke run below to review all seven application writes after deployment, including both semantic outcomes and both revocation stages. [Studionet contract explorer](https://explorer-studio.genlayer.com/address/0x4364493ee771f86100c6Bb03Dd83B2438Ac1bca5) · [Studionet deployment receipt](https://explorer-studio.genlayer.com/tx/0x6f4166acd321586b80fba398727578b2052ef13a3b5ab9dac65fd9082676f379)
+
 ## Review the captured Clarke run
 
 Use the transaction links and readbacks in [verification evidence](verification.md). The approved test wallet is `0xf6dBF59cCaA56D044c3e7Bb72a136B96C277d52B`. The deployed contract is `0xcfc99a10e0fa2c7aeb794721cc59bf77542c3eaa`.
